@@ -4,9 +4,9 @@
 
 I own end-to-end quality for live production web and mobile apps, from test planning and execution to security escalation and release sign-off. 2.5+ years in QA.
 
-🌐 **Portfolio:** [vishnushanmugam.github.io/Portfolio](https://vishnushanmugam.github.io/Portfolio/)
-💼 **LinkedIn:** [linkedin.com/in/vishnu-shanmugam](https://www.linkedin.com/in/vishnu-shanmugam/)
-📫 **Email:** [vishnuskalai21@gmail.com](mailto:vishnuskalai21@gmail.com)
+🌐 **Portfolio:** [Portfolio](https://vishnushanmugam.github.io/Portfolio/)
+💼 **LinkedIn:** [linkedin](https://www.linkedin.com/in/vishnu-shanmugam/)
+📫 **Email:** [Email](mailto:vishnuskalai21@gmail.com)
 
 ---
 
