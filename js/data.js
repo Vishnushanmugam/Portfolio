@@ -3,25 +3,25 @@ const GH = 'https://github.com/Vishnushanmugam/'
 
 /* "What I test" — `obj` is the drawing the background zooms into */
 window.DOMAINS = [
-	{ obj: 'browser', title: 'Manual & E2E Testing', text: 'End-to-end testing of live web apps across the full order lifecycle: test plans, 3,000+ test cases, cross-portal data checks, payment flows (checkout, VAT, payouts) and clear, reproducible bug reports.', chips: ['Functional', 'E2E', 'UI', 'Integration', 'Regression', 'Smoke', 'Sanity', 'Exploratory'] },
-	{ obj: 'phone', title: 'Mobile & Localization', text: 'Cross-platform checks on Android and iOS, plus localization testing in English, German and Italian, so every release works on every screen and in every language.', chips: ['Android', 'iOS', 'Responsive', 'Localization', 'EN · DE · IT'] },
+	{ obj: 'browser', title: 'Manual & E2E Testing', text: 'End-to-end testing of live web apps across the full order lifecycle: test plans, 3,000+ test cases, cross-portal data checks, payment flows (checkout, taxes, payouts) and clear, reproducible bug reports.', chips: ['Functional', 'E2E', 'UI', 'Integration', 'Regression', 'Smoke', 'Sanity', 'Exploratory'] },
+	{ obj: 'phone', title: 'Mobile & Localization', text: 'Cross-platform checks on Android and iOS, plus multi-language localization testing, so every release works on every screen and in every language.', chips: ['Android', 'iOS', 'Responsive', 'Localization', 'Multi-language'] },
 	{ obj: 'api', title: 'API Testing', text: 'Testing REST APIs for correct requests, responses and status codes, and checking that no sensitive data leaks out.', chips: ['Postman', 'REST APIs', 'Status codes', 'JSON validation', 'MySQL'] },
 	{ obj: 'bug', title: 'Security & Bug Hunting', text: 'Finding high-risk defects before users do: 5+ per sprint, including data exposed in API responses and unsafe file uploads in live production.', chips: ['OWASP basics', 'Exploratory', 'Defect life cycle', 'Root-cause analysis'] },
 	{ obj: 'terminal', title: 'Test Automation', text: 'UI automation that runs in CI, from Playwright and Selenium scripts to full Katalon Studio projects with reports for every run.', chips: ['Playwright', 'Selenium', 'Katalon Studio', 'Robot Framework', 'Jenkins', 'GitHub Actions'] },
-	{ obj: 'ai', title: 'AI & LLM Testing', text: 'Testing AI assistants such as Navi for accurate answers, hallucinations, agreeing with wrong user claims, and out-of-scope requests. I also use AI agents and Gen AI to design tests and prepare test data, cutting test-design time by up to 50%.', chips: ['Response validation', 'Hallucination testing', 'Prompt-based testing', 'AI agents', 'ChatGPT', 'Gemini', 'Claude'] },
+	{ obj: 'ai', title: 'AI & LLM Testing', text: 'Testing AI chat assistants for accurate answers, hallucinations, agreeing with wrong user claims, and out-of-scope requests. I also use AI agents and Gen AI to design tests and prepare test data, cutting test-design time by up to 50%.', chips: ['Response validation', 'Hallucination testing', 'Prompt-based testing', 'AI agents', 'ChatGPT', 'Gemini', 'Claude'] },
 ]
 
 /* Project carousel */
 window.PROJECTS = [
 	{
-		art: 'shop', title: 'ShipFarmy', cat: 'Testing at DeutNet', role: 'QA owner',
-		short: 'End-to-end QA for a B2B fresh-produce e-commerce platform with Ops, Client and Farmer portals and the Navi AI assistant, covering farmer onboarding through order approval, shipment and delivery.',
+		art: 'shop', title: 'B2B e-commerce platform', cat: 'Client project at DeutNet', role: 'QA owner',
+		short: 'End-to-end QA for a client’s B2B e-commerce platform with several user portals and an AI chat assistant, covering the full order lifecycle from onboarding to delivery.',
 		points: [
 			'Run functional, smoke, sanity, regression, UI, API and E2E testing across the full order lifecycle.',
-			'Validate cross-portal data sync: delivery schedules, client delivery windows, co-shipping, courier setup and order/shipment counts.',
-			'Verify payment flows: checkout, VAT on orders and farmer payout eligibility.',
-			'Test the Navi AI assistant (LLM) for accuracy against platform data, hallucinations, agreeing with wrong user claims, out-of-scope requests and configuration-based online lookup.',
-			'Localization testing in English, German and Italian; QA tasks and defects tracked in GitHub Projects.',
+			'Validate data sync between portals: schedules, delivery settings and order counts.',
+			'Verify payment flows: checkout, taxes and payouts.',
+			'Test the AI chat assistant (LLM) for accuracy against platform data, hallucinations, agreeing with wrong user claims and out-of-scope requests.',
+			'Multi-language localization testing; QA tasks and defects tracked in GitHub Projects.',
 		],
 		stack: ['E2E', 'API', 'LLM testing', 'Localization', 'GitHub Projects'],
 		links: [],
